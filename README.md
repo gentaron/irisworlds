@@ -1,17 +1,13 @@
-<div align="center">
+# Iris 人物資料
 
-# Iris Worlds
+## 対象
+
+Eternal Dominion Universe の架空の人物 Iris を扱うウェブサイトです。
 
 **Iris ("The Blue Phantom") — EDU Universe Character Site**
 
 [English](#english) · [日本語](#日本語)
 
-</div>
-
-[![Next.js](https://img.shields.io/badge/Next.js-16-000000?style=flat-square&logo=next.js)](https://nextjs.org)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript)](https://www.typescriptlang.org)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind-v4-06B6D4?style=flat-square&logo=tailwindcss)](https://tailwindcss.com)
-[![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)]()
 
 🌐 **Live**: [irisworlds.netlify.app](https://irisworlds.netlify.app)
 
@@ -41,13 +37,11 @@ Vermillion, Blue Rose, Mieltenga, SS Range, Iron Syndicate, SUDOM, Crosevia, Aug
 ### Quick Start
 
 ```bash
-git clone https://github.com/gentaron/irisworlds.git && cd irisworlds
 npm install
 npm run dev          # http://localhost:3000
 npm run build        # production build
 npm run start        # production server
 ```
-
 ### Tech Stack
 
 | Layer | Technology |
@@ -79,7 +73,6 @@ irisworlds/
 │   └── world.html        # World archives with sidebar navigation
 └── netlify.toml          # Netlify deploy config (publishes website/)
 ```
-
 ---
 
 ## English
@@ -103,25 +96,25 @@ Iris Worlds is a dual-layer site for the character **Iris** ("The Blue Phantom")
 
 | Repo | Description |
 |------|-------------|
-| [gentaron/edu](https://github.com/gentaron/edu) | Main EDU application |
-| [gentaron/edutext](https://github.com/gentaron/edutext) | Story text files (JP/EN) |
-| [gentaron/image](https://github.com/gentaron/image) | Character artwork |
-| [gentaron/eurekaspace](https://github.com/gentaron/eurekaspace) | EDU encyclopedia site |
-| [gentaron/laylaland](https://github.com/gentaron/laylaland) | Layla character site |
+| [edu](https://github.com/gentaron/edu) | Main EDU application |
+| [edutext](https://github.com/gentaron/edutext) | Story text files (JP/EN) |
+| [image](https://github.com/gentaron/image) | Character artwork |
+| [eurekaspace](https://github.com/gentaron/eurekaspace) | EDU encyclopedia site |
+| [laylaland](https://github.com/gentaron/laylaland) | Layla character site |
 
 ## License
 
 [MIT](LICENSE)
 
-<!-- ecosystem:begin (自動生成: gentaron/infocollect の ecosystem/registry.json から。手で直さない) -->
+<!-- ecosystem:begin -->
 
 ## つながり
 
 gentaron のリポジトリ群のうち **EDU 宇宙** の一つ。Iris（The Blue Phantom）のキャラクターサイト。
 
 - **受け取る**: [edutext](https://github.com/gentaron/edutext)（EDU の原典）、[image](https://github.com/gentaron/image)（キャラクターアート）
-- **同じ島**: [edu](https://github.com/gentaron/edu)、[eurekaspace](https://github.com/gentaron/eurekaspace)、[laylaland](https://github.com/gentaron/laylaland)、[edunft](https://github.com/gentaron/edunft)、[gamemina](https://github.com/gentaron/gamemina)
+- **同じ島**: [edu](https://github.com/gentaron/edu)、[eurekaspace](https://github.com/gentaron/eurekaspace)、[laylaland](https://github.com/gentaron/laylaland)、[edunft](https://github.com/gentaron/edunft)、[gamemina](https://github.com/gentaron/symphony-of-stars-game)
 
-全体の地図 → [ecosystem](https://github.com/gentaron/infocollect/blob/HEAD/ecosystem/README.md)
+全体の地図 → [ecosystem](https://github.com/gentaron/technical-source-index/blob/HEAD/ecosystem/README.md)
 
 <!-- ecosystem:end -->
